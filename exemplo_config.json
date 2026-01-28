@@ -1,0 +1,78 @@
+{
+  "ano": 2026,
+  "logo_path": "logo.png",
+  
+  "inicio_trimestre_1_noturno": "2026-01-13",
+  "inicio_trimestre_1_weekend": "2026-01-17",
+  "inicio_trimestre_2_noturno": "2026-04-13",
+  "inicio_trimestre_2_weekend": "2026-04-18",
+  "inicio_trimestre_3_noturno": "2026-07-13",
+  "inicio_trimestre_3_weekend": "2026-07-18",
+  "inicio_trimestre_4_noturno": "2026-10-05",
+  "inicio_trimestre_4_weekend": "2026-10-10",
+  
+  "feriados_extras": ["2026-02-16", "2026-02-17"],
+  "feriados_estaduais": ["2026-07-09"],
+  "feriados_municipais": ["2026-01-20"],
+  "recessos": ["2026-12-24", "2026-12-25", "2026-12-31"],
+  
+  "prr_trimestre_1": "2026-01-19",
+  "prr_trimestre_2": "2026-04-20",
+  "prr_trimestre_3": "2026-07-20",
+  "prr_trimestre_4": "2026-10-12",
+  
+  "premo_trimestre_1": "2026-01-26",
+  "premo_trimestre_2": "2026-04-27",
+  "premo_trimestre_3": "2026-07-27",
+  "premo_trimestre_4": "2026-10-19",
+  
+  "fpl_trimestre_1": "2026-04-03",
+  "fpl_trimestre_2": "2026-07-03",
+  "fpl_trimestre_3": "2026-09-25",
+  "fpl_trimestre_4": "2026-12-18",
+  
+  "aa_trimestre_1": "2026-04-06",
+  "aa_trimestre_2": "2026-07-06",
+  "aa_trimestre_3": "2026-09-28",
+  "aa_trimestre_4": "2026-12-21",
+  
+  "pf_trimestre_1": "2026-04-07",
+  "pf_trimestre_2": "2026-07-07",
+  "pf_trimestre_3": "2026-09-29",
+  "pf_trimestre_4": "2026-12-22",
+  
+  "faa_trimestre_1": "2026-04-08",
+  "faa_trimestre_2": "2026-07-08",
+  "faa_trimestre_3": "2026-09-30",
+  "faa_trimestre_4": "2026-12-23",
+  
+  "pj_trimestre_1": "2026-04-09",
+  "pj_trimestre_2": "2026-07-09",
+  "pj_trimestre_3": "2026-10-01",
+  "pj_trimestre_4": "2026-12-28",
+  
+  "qp_trimestre_1": "2026-03-13",
+  "qp_trimestre_2": "2026-06-12",
+  "qp_trimestre_3": "2026-09-11",
+  "qp_trimestre_4": "2026-12-04",
+  
+  "pas_trimestre_1": "2026-04-10",
+  "pas_trimestre_2": "2026-07-10",
+  "pas_trimestre_3": "2026-10-02",
+  "pas_trimestre_4": "2026-12-29",
+  
+  "pcot_trimestre_1": "2026-03-20",
+  "pcot_trimestre_2": "2026-06-19",
+  "pcot_trimestre_3": "2026-09-18",
+  "pcot_trimestre_4": "2026-12-11",
+  
+  "ipr_trimestre_1": "2026-03-30",
+  "ipr_trimestre_2": "2026-06-29",
+  "ipr_trimestre_3": "2026-09-28",
+  "ipr_trimestre_4": "2026-12-21",
+  
+  "fpr_trimestre_1": "2026-04-06",
+  "fpr_trimestre_2": "2026-07-06",
+  "fpr_trimestre_3": "2026-10-05",
+  "fpr_trimestre_4": "2026-12-28"
+}
